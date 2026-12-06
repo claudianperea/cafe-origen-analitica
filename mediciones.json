@@ -1,0 +1,225 @@
+{
+  "node": "v22.16.0",
+  "fecha": "2026-12-05T15:39:54.256Z",
+  "operaciones": [
+    {
+      "n": 100,
+      "totalVendido": 100,
+      "ventaMayor": 199,
+      "totalPorCiudad": 100,
+      "primeraVenta": 1
+    },
+    {
+      "n": 1000,
+      "totalVendido": 1000,
+      "ventaMayor": 1999,
+      "totalPorCiudad": 1000,
+      "primeraVenta": 1
+    },
+    {
+      "n": 10000,
+      "totalVendido": 10000,
+      "ventaMayor": 19999,
+      "totalPorCiudad": 10000,
+      "primeraVenta": 1
+    },
+    {
+      "n": 100000,
+      "totalVendido": 100000,
+      "ventaMayor": 199999,
+      "totalPorCiudad": 100000,
+      "primeraVenta": 1
+    }
+  ],
+  "lento": [
+    {
+      "n": 1000,
+      "ms": 4.8606,
+      "pares": 499500
+    },
+    {
+      "n": 2000,
+      "ms": 12.6183,
+      "pares": 1999000
+    },
+    {
+      "n": 4000,
+      "ms": 53.5857,
+      "pares": 7998000
+    },
+    {
+      "n": 8000,
+      "ms": 206.8264,
+      "pares": 31996000
+    },
+    {
+      "n": 16000,
+      "ms": 959.0598,
+      "pares": 127992000
+    }
+  ],
+  "recurrentes": [
+    {
+      "n": 1000,
+      "original": 2.9808,
+      "set": 0.2043,
+      "map": 0.3032
+    },
+    {
+      "n": 10000,
+      "original": 382.4283,
+      "set": 1.7977,
+      "map": 1.755
+    },
+    {
+      "n": 100000,
+      "original": null,
+      "set": 31.23,
+      "map": 11.8109
+    }
+  ],
+  "reportes": [
+    {
+      "n": 10000,
+      "v01": 23.9924,
+      "v10": 11.1574
+    },
+    {
+      "n": 100000,
+      "v01": 30.0763,
+      "v10": 61.8242
+    }
+  ],
+  "funciones": [
+    {
+      "nombre": "valorVenta",
+      "ms": 0.0242
+    },
+    {
+      "nombre": "normalizarCiudad",
+      "ms": 0.0032
+    },
+    {
+      "nombre": "totalVendido",
+      "ms": 0.3204
+    },
+    {
+      "nombre": "unidadesVendidas",
+      "ms": 0.0239
+    },
+    {
+      "nombre": "ventaMayor",
+      "ms": 0.0327
+    },
+    {
+      "nombre": "ventasValidas",
+      "ms": 0.0753
+    },
+    {
+      "nombre": "ticketPromedio",
+      "ms": 0.0987
+    },
+    {
+      "nombre": "ventasPorCiudad",
+      "ms": 1.1283
+    },
+    {
+      "nombre": "totalVendidoM",
+      "ms": 0.9361
+    },
+    {
+      "nombre": "unidadesVendidasM",
+      "ms": 0.7485
+    },
+    {
+      "nombre": "ventasPorCiudadM",
+      "ms": 1.2396
+    },
+    {
+      "nombre": "totalPorCiudad",
+      "ms": 1.0909
+    },
+    {
+      "nombre": "unidadesPorProducto",
+      "ms": 0.2936
+    },
+    {
+      "nombre": "topProductosPorValor",
+      "ms": 0.3113
+    },
+    {
+      "nombre": "ventasDelDia",
+      "ms": 0.1805
+    },
+    {
+      "nombre": "primeraVenta",
+      "ms": 0.0007
+    },
+    {
+      "nombre": "clientesRecurrentes",
+      "ms": 368.774
+    },
+    {
+      "nombre": "totalCiudadCadena",
+      "ms": 2.2339
+    },
+    {
+      "nombre": "totalCiudadUnaPasada",
+      "ms": 0.9191
+    },
+    {
+      "nombre": "clientesRecurrentesSet",
+      "ms": 0.8166
+    },
+    {
+      "nombre": "comprasPorCliente",
+      "ms": 0.5493
+    },
+    {
+      "nombre": "clientesRecurrentesMap",
+      "ms": 0.5585
+    },
+    {
+      "nombre": "comboRegaloBruto",
+      "ms": 0.0575
+    },
+    {
+      "nombre": "comboRegalo",
+      "ms": 0.0059
+    },
+    {
+      "nombre": "productoEstrellaPorCiudad",
+      "ms": 3.4271
+    },
+    {
+      "nombre": "primerClienteUnico",
+      "ms": 0.7767
+    },
+    {
+      "nombre": "mejorSemanaBruta",
+      "ms": 1.8721
+    },
+    {
+      "nombre": "mejorSemana",
+      "ms": 0.5393
+    },
+    {
+      "nombre": "parMasCercano",
+      "ms": 0.0148
+    }
+  ],
+  "proyeccion": [
+    {
+      "n": 100000,
+      "ms": 37463.2734375
+    },
+    {
+      "n": 1000000,
+      "ms": 3746327.34375
+    }
+  ],
+  "ventana": {
+    "bruta": 1.1446,
+    "optimizada": 0.3413
+  }
+}
