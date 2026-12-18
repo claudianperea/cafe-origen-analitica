@@ -68,14 +68,4 @@ Para clonar *tu* repositorio después de publicarlo, utiliza `git clone URL_DE_T
 - Primer cliente con una sola compra: **C04**.
 - Combo de $87.000: **Origen Huila 500 g + Origen Sierra 500 g**.
 
-## Medición y reproducibilidad
 
-La duración real depende del computador, de Node.js, de la distribución aleatoria, de la compilación JIT y del estado del sistema. `mediciones.json` conserva una muestra de ejecuciones de prueba; para medir en tu equipo ejecuta `node src/medir.js`. Las proyecciones son aproximaciones matemáticas, no promesas de latencia. Las versiones de fuerza bruta se conservan para estudiar la diferencia y **no se llaman dentro del reporte final v1.0**.
-
-## Aprender el código
-
-Lee `GUIA_CODIGO.md` en orden. Comienza por `datos.js` → `generador.js` → funciones simples de `analitica.js` → `verificar.js` → `reporte.js`.
-
-## Git: 12 commits
-
-El código descargado reúne el estado final. Si el curso exige **un commit por MiniReto**, esos commits deben realizarse en el historial real durante el desarrollo de cada reto; no es correcto afirmar que ya existen. Los comandos básicos son `git add .`, `git commit -m "mensaje"` y `git push`. Comprueba el historial con `git log --oneline`.
