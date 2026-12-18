@@ -1,6 +1,6 @@
 # GUÍA PARA ENTENDER CADA ARCHIVO Y CADA INSTRUCCIÓN
-
-> Esta guía es complementaria a los comentarios en español que están **dentro de cada archivo `.js`**. El propósito es que puedas estudiar el código por partes incluso si tienes poco tiempo. Lee cada función con sus **entradas → proceso → salida**.
+Esta guia fue relizada con el fin de ayudarme a prender y repasar lo que se realizo en Cafe Origen.
+> Esta guía es complementaria a los comentarios en español que están **dentro de cada archivo `.js`**.
 
 # 0. Antes de leer una función
 
