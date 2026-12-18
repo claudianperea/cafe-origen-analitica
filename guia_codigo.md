@@ -287,13 +287,3 @@ Para recurrentes, ordenamos **arreglos nuevos devueltos por las funciones**, no 
 | Ciudad repetida | Diferencia en espacios o capitalización | `trim()`, `toLowerCase()` |
 | Ranking modifica las ventas | `sort` se ejecuta sobre entrada original | Ordena una copia o agrupación nueva |
 | Función lenta | Recorre pares o busca con `includes` dentro de ciclos | Sustituye búsquedas repetidas por Map/Set |
-
-# 13. Orden rápido para estudiar (20–30 minutos)
-
-1. **5 min:** `datos.js` y `explorar.js`, recuerda estructura e índices.
-2. **7 min:** `valorVenta`, `totalVendido`, `ventaMayor` y `ticketPromedio`.
-3. **5 min:** `map`, `filter`, `reduce` y agrupación.
-4. **5 min:** fuerza bruta frente a `Set` / `Map`.
-5. **5 min:** ventana deslizante y dos punteros; revisa un ejemplo de cada uno.
-
-**Truco de lectura:** para cada función escribe en una hoja: **entrada / qué recorro / qué guardo / qué comparo / qué devuelvo / qué pasa si no hay datos**. Esa tabla te ayuda a explicar tu programa incluso si no memorizas todas las líneas.
