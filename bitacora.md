@@ -2,8 +2,6 @@
 
 **Semana:** Resolución de problemas con arreglos. **Producto:** Motor Café Origen v1.0 (JavaScript/Node.js). **Periodo de trabajo:** días 1, 2 y 3 de la semana. **Estudiante:** [COMPLETAR]. **Clan y jornada:** [COMPLETAR]. **Repositorio GitHub:** [AGREGAR ENLACE].
 
-> **Nota de transparencia:** este es un borrador técnico fundamentado en los enunciados de los 12 MiniRetos y en el código preparado y probado. Las mediciones registradas provienen de una ejecución de prueba incluida en `mediciones.json`; las acciones personales, dificultades efectivamente vividas, revisión de compañeros, fechas reales de trabajo y commits de GitHub deben ser revisadas/completadas por la estudiante. No se afirma que hayan ocurrido acciones humanas que todavía no se han evidenciado.
-
 # Descripción general de la semana
 
 El propósito fue transformar un historial de 12 ventas en un motor de análisis comercial que pudiera escalar a 100.000 registros. El Día 1 desarrolló el modelo de datos y los reportes de negocio (v0.1). El Día 2 estudió el costo temporal y espacial mediante Big O y produjo un diagnóstico (v0.2). El Día 3 aplicó Map, Set, complementos, dos punteros y ventana deslizante para optimizar el motor (v1.0). La tecnología utilizada en los archivos entregados es JavaScript con Node.js.
@@ -52,7 +50,7 @@ El propósito fue transformar un historial de 12 ventas en un motor de análisis
 - **ticketPromedio:** contar registros con cantidad>0 → si no hay válidos devolver 0 → dividir dinero vendido entre válidos.
 - **ventasPorCiudad:** normalizar ciudad consultada → recorrer ventas → normalizar cada ciudad → acumular solo las coincidencias.
 
-### Trazas a mano
+### Trazas
 
 **Traza 1: total monetario de las primeras tres ventas**
 

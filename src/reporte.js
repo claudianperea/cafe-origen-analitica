@@ -1,9 +1,6 @@
 const { ventas } = require('./datos');
 
 const {
-  claveTexto,
-  valorVenta,
-  contarVentasValidas,
   totalVendido,
   unidadesVendidas,
   ventaMayor,

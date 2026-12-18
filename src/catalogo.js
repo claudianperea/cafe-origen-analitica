@@ -9,4 +9,4 @@ const catalogo = [
   {producto:'Prensa francesa', precio:95000},
   {producto:'Molino manual', precio:120000}
 ];
-module.exports = catalogo; // Permite reutilizar el catálogo.
+module.exports = catalogo;
